@@ -1,0 +1,98 @@
+ <div class="planet-header">
+                        <div class="planet-img" style="background-image: url('${planet.image}');"></div>
+                        <div class="planet-name">${planet.name}</div>
+                    </div>
+                    <div class="planet-info">
+                        <p class="planet-description">${planet.description}</p>
+                        <div class="planet-stats">
+                            <div class="stat">
+                                <span class="stat-value">${planet.orbitDays}</span>
+                                <span class="stat-label">Orbit Days</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">${planet.moons}</span>
+                                <span class="stat-label">Moons</span>
+                            </div>
+                            <div class="stat">
+                                <span class="stat-value">${planet.diameter}</span>
+                                <span class="stat-label">Diameter</span>
+                            </div>
+                        </div>
+                    </div>
+
+
+
+const planets = [
+    {
+        name: "Mercury",
+        color: "#8C7853",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The smallest and innermost planet in the Solar System. Its surface is heavily cratered and resembles the Moon.",
+        orbitDays: 88,
+        moons: 0,
+        diameter: "4,879 km"
+    },
+    {
+        name: "Venus",
+        color: "#E39E1C",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The second planet from the Sun, named after the Roman goddess of love and beauty.",
+        orbitDays: 225,
+        moons: 0,
+        diameter: "12,104 km"
+    },
+    {
+        name: "Earth",
+        color: "#2B6AAB",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "Our home planet, the only known celestial body to harbor life. Over 70% of its surface is covered in water.",
+        orbitDays: 365,
+        moons: 1,
+        diameter: "12,742 km"
+    },
+    {
+        name: "Mars",
+        color: "#C1440E",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The fourth planet from the Sun, often called the 'Red Planet' due to its reddish appearance.",
+        orbitDays: 687,
+        moons: 2,
+        diameter: "6,779 km"
+    },
+    {
+        name: "Jupiter",
+        color: "#D8CA9D",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The largest planet in our solar system, a gas giant with a prominent Great Red Spot.",
+        orbitDays: 4333,
+        moons: 79,
+        diameter: "139,820 km"
+    },
+    {
+        name: "Saturn",
+        color: "#E4CD9E",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The sixth planet from the Sun, famous for its prominent ring system made of ice particles.",
+        orbitDays: 10759,
+        moons: 82,
+        diameter: "116,460 km"
+    },
+    {
+        name: "Uranus",
+        color: "#ACE5EE",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The seventh planet from the Sun, an ice giant with a unique sideways rotation.",
+        orbitDays: 30687,
+        moons: 27,
+        diameter: "50,724 km"
+    },
+    {
+        name: "Neptune",
+        color: "#4E5DAB",
+        image: "https://images.unsplash.com/photo-1614313913007-2b4ae8ce32d6?ixlib=rb-4.0.3&ixid=M3wxMjA3fDB8MHxwaG90by1wYWdlfHx8fGVufDB8fHx8fA%3D%3D&auto=format&fit=crop&w=1000&q=80",
+        description: "The eighth and farthest known planet from the Sun, a deep blue ice giant with supersonic winds.",
+        orbitDays: 60190,
+        moons: 14,
+        diameter: "49,244 km"
+    }
+]
